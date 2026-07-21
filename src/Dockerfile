@@ -19,5 +19,7 @@ RUN set -exu \
   && apt-get -yq clean
 
 COPY backup.sh /backup.sh
+COPY entrypoint.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh
 
-ENTRYPOINT ["proxmox-backup-client"]
+ENTRYPOINT ["/entrypoint.sh"]
