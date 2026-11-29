@@ -7,7 +7,7 @@ RUN set -exu \
 
 ADD --chmod=644 --chown=root:root https://enterprise.proxmox.com/debian/proxmox-archive-keyring-trixie.gpg /usr/share/keyrings/proxmox-archive-keyring.gpg 
 
-COPY ./proxmox.sources /etc/apt/sources.list.d/
+COPY src/proxmox.sources /etc/apt/sources.list.d/
 
 RUN set -exu \
   && export DEBIAN_FRONTEND=noninteractive \
