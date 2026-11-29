@@ -1,5 +1,12 @@
 #!/bin/bash
 
+set -x
+
+set -a
+# entrypoint.sh populates this for us
+source /etc/pbs-env
+set +a
+
 proxmox-backup-client \
     backup \
     --backup-id "${PBS_BACKUP_ID}" \
