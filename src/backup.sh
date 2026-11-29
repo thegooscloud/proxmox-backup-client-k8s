@@ -1,11 +1,11 @@
 #!/bin/bash
 
-set -x
-
 set -a
 # entrypoint.sh populates this for us
 source /etc/pbs-env
 set +a
+
+set -x
 
 proxmox-backup-client \
     backup \
